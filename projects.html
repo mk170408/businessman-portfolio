@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects &amp; Investments — Devraj Kulkarni | Portfolio</title>
+  <meta name="description" content="Filterable showcase of fictional real estate developments, technology initiatives, expansion projects, strategic partnerships, and investments led by Devraj Kulkarni.">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="bg-black-luxury">
+
+  <!-- Fixed Navigation -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg luxury-nav navbar-dark nav-solid" aria-label="Primary Navigation">
+    <div class="container">
+      <a class="brand-monogram" href="./index.html" aria-label="Devraj Kulkarni Home">
+        <span class="monogram-box">DK</span>
+        <span class="brand-text">
+          <span class="brand-name">Devraj Kulkarni</span>
+          <span class="brand-sub">Entrepreneur &middot; Investor</span>
+        </span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="primaryNav">
+        <ul class="navbar-nav align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./businesses.html">Businesses</a></li>
+          <li class="nav-item"><a class="nav-link" href="./achievements.html">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link active" href="./projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="./gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="page-hero-bg" style="background-image: url('./assets/images/project-mumbai.jpg');"></div>
+      <div class="container">
+        <nav class="breadcrumb-luxury" aria-label="Breadcrumb">
+          <a href="./index.html">Home</a>
+          <span class="sep">/</span>
+          <span class="text-gold">Projects &amp; Investments</span>
+        </nav>
+        <div class="row align-items-end g-4">
+          <div class="col-lg-8">
+            <span class="eyebrow">Strategic Portfolio</span>
+            <h1>Projects &amp; Investments</h1>
+            <p class="section-lead text-muted-light mb-0">Landmark real estate developments, enterprise technology rollouts, global expansion mandates, and institutional co-investment partnerships.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <span class="demo-badge">Illustrative Fictional Projects</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILTERABLE PROJECTS GRID -->
+    <section class="section-pad bg-ivory">
+      <div class="container">
+        <div class="filter-bar" id="projectFilters" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Initiatives</button>
+          <button type="button" class="filter-btn" data-filter="realestate">Real Estate</button>
+          <button type="button" class="filter-btn" data-filter="technology">Technology</button>
+          <button type="button" class="filter-btn" data-filter="expansion">Expansion</button>
+          <button type="button" class="filter-btn" data-filter="partnerships">Partnerships</button>
+          <button type="button" class="filter-btn" data-filter="investments">Investments</button>
+        </div>
+
+        <div class="row g-4" id="projectsGrid">
+
+          <!-- Project 1 -->
+          <div class="col-md-6 col-lg-4 filter-item reveal" data-category="realestate">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="./assets/images/project-mumbai.jpg" alt="One Bandra Crest skyline view in Mumbai" loading="lazy">
+                <span class="project-status">Completed &middot; Demo</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta"><span>Real Estate</span><span>Mumbai</span></div>
+                <h2 class="h3 font-display text-dark mb-2">One Bandra Crest Tower</h2>
+                <p class="small text-muted-dark">A flagship Grade-A commercial headquarters designed with landscaped sky terraces, acoustic double-skin glazing, and smart energy telemetry.</p>
+                <div class="project-specs">
+                  <span><i class="bi bi-building me-1 text-gold"></i> 1.2M Sq. Ft. (Demo)</span>
+                  <span>2024</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6 col-lg-4 filter-item reveal reveal-delay-1" data-category="technology">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="./assets/images/biz-tech.jpg" alt="VantageCore AI Innovation Hub in Bengaluru" loading="lazy">
+                <span class="project-status">Active &middot; Demo</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta"><span>Technology</span><span>Bengaluru</span></div>
+                <h2 class="h3 font-display text-dark mb-2">VantageCore Enterprise AI Lab</h2>
+                <p class="small text-muted-dark">A dedicated engineering campus delivering predictive supply-chain platforms, responsible generative AI copilots, and sovereign cloud frameworks.</p>
+                <div class="project-specs">
+                  <span><i class="bi bi-cpu me-1 text-gold"></i> Applied AI Suite</span>
+                  <span>2025</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-6 col-lg-4 filter-item reveal reveal-delay-2" data-category="expansion">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="./assets/images/project-resort.jpg" alt="Coastal villa retreat expansion at twilight" loading="lazy">
+                <span class="project-status">In Development</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta"><span>Expansion</span><span>South Goa</span></div>
+                <h2 class="h3 font-display text-dark mb-2">Sovereign Cliffside Residences</h2>
+                <p class="small text-muted-dark">An ultra-private collection of stone-and-glass sanctuary villas overlooking the Arabian Sea, expanding Sovereign Suites into destination wellness retreats.</p>
+                <div class="project-specs">
+                  <span><i class="bi bi-compass me-1 text-gold"></i> 34 Private Villas</span>
+                  <span>2026</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="col-md-6 col-lg-4 filter-item reveal" data-category="realestate">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="./assets/images/project-campus.jpg" alt="The Meridien Residences glass tower at twilight" loading="lazy">
+                <span class="project-status">Completed &middot; Demo</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta"><span>Real Estate</span><span>Pune</span></div>
+                <h2 class="h3 font-display text-dark mb-2">The Meridian Residences</h2>
+                <p class="small text-muted-dark">Low-density architectural apartments wrapped in sculpted cantilevered balconies and three acres of serene botanical gardens.</p>
+                <div class="project-specs">
+                  <span><i class="bi bi-house-door me-1 text-gold"></i> 148 Residences</span>
+                  <span>2023</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="col-md-6 col-lg-4 filter-item reveal reveal-delay-1" data-category="partnerships">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="./assets/images/project-partnership.jpg" alt="Strategic cross-border partnership handshake" loading="lazy">
+                <span class="project-status">Alliance &middot; Demo</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta"><span>Partnerships</span><span>Mumbai &middot; Dubai</span></div>
+                <h2 class="h3 font-display text-dark mb-2">Indo-Gulf Logistics &amp; Capital Forum</h2>
+                <p class="small text-muted-dark">A joint strategic alliance facilitating co-investment pipelines across sustainable hospitality, commercial real estate, and digital infrastructure.</p>
+                <div class="project-specs">
+                  <span><i class="bi bi-globe2 me-1 text-gold"></i> Bilateral JV</span>
+                  <span>2025</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 6 -->
+          <div class="col-md-6 col-lg-4 filter-item reveal reveal-delay-2" data-category="investments">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="./assets/images/project-retail-hub.jpg" alt="Minimalist luxury executive suite" loading="lazy">
+                <span class="project-status">Portfolio &middot; Demo</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta"><span>Investments</span><span>Pan-India</span></div>
+                <h2 class="h3 font-display text-dark mb-2">Kulkarni Heritage Craft Fund</h2>
+                <p class="small text-muted-dark">A growth-equity vehicle backing modern Indian design houses, sustainable textiles, and artisan-led direct-to-consumer luxury ventures.</p>
+                <div class="project-specs">
+                  <span><i class="bi bi-briefcase me-1 text-gold"></i> Growth Equity</span>
+                  <span>2024</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 7 -->
+          <div class="col-md-6 col-lg-4 filter-item reveal" data-category="expansion">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="./assets/images/biz-retail.jpg" alt="Kala and Loom flagship boutique showroom" loading="lazy">
+                <span class="project-status">Launched &middot; Demo</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta"><span>Expansion</span><span>New Delhi</span></div>
+                <h2 class="h3 font-display text-dark mb-2">Kala &amp; Loom Atelier Flagship</h2>
+                <p class="small text-muted-dark">A multi-level travertine-and-brass retail gallery blending bespoke tailoring salons, rare handloom archives, and private client appointments.</p>
+                <div class="project-specs">
+                  <span><i class="bi bi-bag me-1 text-gold"></i> 18,000 Sq. Ft.</span>
+                  <span>2024</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 8 -->
+          <div class="col-md-6 col-lg-4 filter-item reveal reveal-delay-1" data-category="investments">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="./assets/images/project-towers.jpg" alt="Urban twin towers residential facade at dusk" loading="lazy">
+                <span class="project-status">Active &middot; Demo</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta"><span>Investments</span><span>Hyderabad</span></div>
+                <h2 class="h3 font-display text-dark mb-2">Urban Living Corridor Co-Investment</h2>
+                <p class="small text-muted-dark">Institutional minority stake in a transit-oriented residential and coworking district serving high-growth technology corridors.</p>
+                <div class="project-specs">
+                  <span><i class="bi bi-graph-up-arrow me-1 text-gold"></i> Long-Term Hold</span>
+                  <span>2025</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 9 -->
+          <div class="col-md-6 col-lg-4 filter-item reveal reveal-delay-2" data-category="partnerships">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="./assets/images/biz-media.jpg" alt="Monolith Media Collective creative studio" loading="lazy">
+                <span class="project-status">Mandate &middot; Demo</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta"><span>Partnerships</span><span>Global</span></div>
+                <h2 class="h3 font-display text-dark mb-2">Monolith Global Brand Studio</h2>
+                <p class="small text-muted-dark">Cross-continental creative partnership pairing Mumbai strategic talent with European editorial directors for international luxury launches.</p>
+                <div class="project-specs">
+                  <span><i class="bi bi-stars me-1 text-gold"></i> Brand Alliance</span>
+                  <span>2025</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+        <p id="projectEmptyMsg" class="text-center text-muted-dark mt-4 d-none">No projects found for the selected category.</p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-band text-center">
+      <div class="container reveal">
+        <span class="eyebrow eyebrow-center">Capital &amp; Strategy</span>
+        <h2 class="display-title text-ivory">Have a Venture or Strategic Opportunity?</h2>
+        <p class="section-lead text-muted-light mx-auto mb-4">Submit a concise investment memo or collaboration proposal to the executive review committee.</p>
+        <a href="./contact.html?interest=Investment%20Partnership" class="btn-gold">Submit Investment Enquiry <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="luxury-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="brand-monogram mb-3" href="./index.html">
+            <span class="monogram-box">DK</span>
+            <span class="brand-text">
+              <span class="brand-name">Devraj Kulkarni</span>
+              <span class="brand-sub">Entrepreneur &middot; Investor &middot; Leader</span>
+            </span>
+          </a>
+          <p class="small mt-3 mb-4" style="max-width: 340px;">Founder &amp; Chairman of Kulkarni Holdings &amp; Ventures — a fictional multi-industry portfolio created for executive website demonstration.</p>
+          <div class="social-links-row">
+            <a href="https://www.linkedin.com/in/parth-patel-6868a6434?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="./contact.html" class="social-icon-btn" aria-label="Executive Email"><i class="bi bi-envelope"></i></a>
+            <a href="./gallery.html" class="social-icon-btn" aria-label="Media Gallery"><i class="bi bi-camera"></i></a>
+            <a href="./businesses.html" class="social-icon-btn" aria-label="Business Portfolio"><i class="bi bi-building"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About Me</a></li>
+            <li><a href="./businesses.html">My Business Empire</a></li>
+            <li><a href="./achievements.html">Achievements</a></li>
+            <li><a href="./projects.html">Projects &amp; Investments</a></li>
+            <li><a href="./gallery.html">Media &amp; Gallery</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <h3 class="footer-heading">Business Categories</h3>
+          <ul class="footer-links">
+            <li><a href="./businesses.html#aurelia">Real Estate &amp; Infrastructure</a></li>
+            <li><a href="./businesses.html#vantagecore">Technology &amp; IT Solutions</a></li>
+            <li><a href="./businesses.html#kalaloom">Retail &amp; Lifestyle</a></li>
+            <li><a href="./businesses.html#sovereign">Hospitality &amp; Luxury</a></li>
+            <li><a href="./businesses.html#meridian">Finance &amp; Consultancy</a></li>
+            <li><a href="./businesses.html#monolith">Digital Marketing &amp; Media</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-3">
+          <h3 class="footer-heading">Executive Office</h3>
+          <ul class="footer-links">
+            <li><i class="bi bi-geo-alt text-gold me-2"></i>Level 42, One Bandra Crest, BKC, Mumbai (Placeholder)</li>
+            <li><i class="bi bi-envelope text-gold me-2"></i><a href="mailto:office@devrajkulkarni-demo.example">office@devrajkulkarni-demo.example</a></li>
+            <li><i class="bi bi-telephone text-gold me-2"></i><a href="tel:+912200000000">+91 22 0000 0000 (Sample)</a></li>
+          </ul>
+          <p class="demo-ribbon-note mb-0">All companies, metrics, and contact details are fictional demonstration content.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <div>&copy; <span id="currentYear">2026</span> Devraj Kulkarni &middot; Kulkarni Holdings &amp; Ventures (Demo Portfolio). All rights reserved.</div>
+        <div>
+          Designed &amp; Developed by
+          <a href="https://www.linkedin.com/in/parth-patel-6868a6434?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="designer-credit-link ms-1">
+            Parth Patel <i class="bi bi-linkedin" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/script.js"></script>
+</body>
+</html>

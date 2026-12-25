@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media &amp; Gallery — Devraj Kulkarni | Executive Archive</title>
+  <meta name="description" content="Browse corporate events, executive meetings, award ceremonies, professional portraits, conferences, and launch highlights from Devraj Kulkarni's demonstration portfolio.">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="bg-black-luxury">
+
+  <!-- Fixed Navigation -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg luxury-nav navbar-dark nav-solid" aria-label="Primary Navigation">
+    <div class="container">
+      <a class="brand-monogram" href="./index.html" aria-label="Devraj Kulkarni Home">
+        <span class="monogram-box">DK</span>
+        <span class="brand-text">
+          <span class="brand-name">Devraj Kulkarni</span>
+          <span class="brand-sub">Entrepreneur &middot; Investor</span>
+        </span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="primaryNav">
+        <ul class="navbar-nav align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./businesses.html">Businesses</a></li>
+          <li class="nav-item"><a class="nav-link" href="./achievements.html">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="./projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link active" href="./gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="page-hero-bg" style="background-image: url('./assets/images/gallery-skyline.jpg');"></div>
+      <div class="container">
+        <nav class="breadcrumb-luxury" aria-label="Breadcrumb">
+          <a href="./index.html">Home</a>
+          <span class="sep">/</span>
+          <span class="text-gold">Media &amp; Gallery</span>
+        </nav>
+        <div class="row align-items-end g-4">
+          <div class="col-lg-8">
+            <span class="eyebrow">Visual Archive</span>
+            <h1>Media &amp; Gallery</h1>
+            <p class="section-lead text-muted-light mb-0">Moments across corporate summits, leadership meetings, award evenings, flagship launches, architecture, and executive portraiture.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <span class="demo-badge">Click Any Frame to Preview</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MASONRY GALLERY -->
+    <section class="section-pad bg-obsidian">
+      <div class="container">
+        <div class="filter-bar filter-bar-dark" id="galleryFilters" role="group" aria-label="Filter gallery images">
+          <button type="button" class="filter-btn active" data-filter="all">All Frames</button>
+          <button type="button" class="filter-btn" data-filter="events">Corporate Events</button>
+          <button type="button" class="filter-btn" data-filter="meetings">Business Meetings</button>
+          <button type="button" class="filter-btn" data-filter="awards">Awards &amp; Gala</button>
+          <button type="button" class="filter-btn" data-filter="portraits">Portraits</button>
+          <button type="button" class="filter-btn" data-filter="launches">Launches &amp; Spaces</button>
+        </div>
+
+        <div class="masonry-grid" id="masonryGallery">
+          <!-- 1 -->
+          <figure class="masonry-item filter-item mb-4" data-category="portraits" data-src="./assets/images/about-editorial.jpg" data-title="Executive Editorial Portrait — Mumbai" data-caption="Professional Photoshoot &middot; Golden-hour portrait overlooking the Mumbai skyline (Fictional Demo)">
+            <img src="./assets/images/about-editorial.jpg" alt="Devraj Kulkarni executive editorial portrait overlooking Mumbai" loading="lazy">
+            <figcaption class="masonry-overlay">
+              <span class="masonry-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+              <span class="masonry-cat">Professional Photoshoot</span>
+              <p class="masonry-title">Executive Portrait, Mumbai</p>
+            </figcaption>
+          </figure>
+
+          <!-- 2 -->
+          <figure class="masonry-item filter-item mb-4" data-category="events" data-src="./assets/images/gallery-summit.jpg" data-title="Annual Leadership Summit &amp; Conference" data-caption="Conferences &middot; Strategy briefing setup ahead of the quarterly executive leadership forum">
+            <img src="./assets/images/gallery-summit.jpg" alt="Corporate conference table with microphones and executives" loading="lazy">
+            <figcaption class="masonry-overlay">
+              <span class="masonry-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+              <span class="masonry-cat">Conferences</span>
+              <p class="masonry-title">Annual Leadership Summit</p>
+            </figcaption>
+          </figure>
+
+          <!-- 3 -->
+          <figure class="masonry-item filter-item mb-4" data-category="awards" data-src="./assets/images/gallery-gala.jpg" data-title="Private Founders Gala Dinner" data-caption="Corporate Events &middot; Evening black-tie table setting in champagne gold and obsidian">
+            <img src="./assets/images/gallery-gala.jpg" alt="Black and gold luxury gala dinner table setup" loading="lazy">
+            <figcaption class="masonry-overlay">
+              <span class="masonry-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+              <span class="masonry-cat">Corporate Events</span>
+              <p class="masonry-title">Private Founders Gala</p>
+            </figcaption>
+          </figure>
+
+          <!-- 4 -->
+          <figure class="masonry-item filter-item mb-4" data-category="meetings" data-src="./assets/images/gallery-boardroom.jpg" data-title="Executive Strategy Boardroom" data-caption="Business Meetings &middot; Dedicated timber boardroom for quarterly governance reviews">
+            <img src="./assets/images/gallery-boardroom.jpg" alt="Modern executive timber boardroom" loading="lazy">
+            <figcaption class="masonry-overlay">
+              <span class="masonry-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+              <span class="masonry-cat">Business Meetings</span>
+              <p class="masonry-title">Strategy Boardroom</p>
+            </figcaption>
+          </figure>
+
+          <!-- 5 -->
+          <figure class="masonry-item filter-item mb-4" data-category="awards" data-src="./assets/images/gallery-award.jpg" data-title="Leadership &amp; Excellence Recognition" data-caption="Award Ceremonies &middot; Illustrative trophy honoring institutional stewardship (Demo)">
+            <img src="./assets/images/gallery-award.jpg" alt="Golden award trophy representing recognition" loading="lazy">
+            <figcaption class="masonry-overlay">
+              <span class="masonry-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+              <span class="masonry-cat">Award Ceremonies</span>
+              <p class="masonry-title">Excellence Recognition</p>
+            </figcaption>
+          </figure>
+
+          <!-- 6 -->
+          <figure class="masonry-item filter-item mb-4" data-category="launches" data-src="./assets/images/biz-hospitality.jpg" data-title="Sovereign Suites Courtyard Unveiling" data-caption="Company Launches &middot; Twilight opening of the heritage courtyard retreat">
+            <img src="./assets/images/biz-hospitality.jpg" alt="Luxury heritage courtyard hotel at twilight" loading="lazy">
+            <figcaption class="masonry-overlay">
+              <span class="masonry-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+              <span class="masonry-cat">Company Launches</span>
+              <p class="masonry-title">Sovereign Suites Launch</p>
+            </figcaption>
+          </figure>
+
+          <!-- 7 -->
+          <figure class="masonry-item filter-item mb-4" data-category="launches" data-src="./assets/images/gallery-conference.jpg" data-title="Executive Atrium &amp; Reception Hall" data-caption="Company Launches &middot; Fluted walnut and marble architectural atrium">
+            <img src="./assets/images/gallery-conference.jpg" alt="Minimalist marble and dark walnut reception hall" loading="lazy">
+            <figcaption class="masonry-overlay">
+              <span class="masonry-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+              <span class="masonry-cat">Launches &amp; Spaces</span>
+              <p class="masonry-title">Executive Atrium Opening</p>
+            </figcaption>
+          </figure>
+
+          <!-- 8 -->
+          <figure class="masonry-item filter-item mb-4" data-category="meetings" data-src="./assets/images/project-partnership.jpg" data-title="Strategic Partnership Signing" data-caption="Business Meetings &middot; Bilateral co-investment agreement concluded in Mumbai">
+            <img src="./assets/images/project-partnership.jpg" alt="Two executives shaking hands in tailored suits" loading="lazy">
+            <figcaption class="masonry-overlay">
+              <span class="masonry-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+              <span class="masonry-cat">Business Meetings</span>
+              <p class="masonry-title">Strategic Alliance</p>
+            </figcaption>
+          </figure>
+
+          <!-- 9 -->
+          <figure class="masonry-item filter-item mb-4" data-category="events" data-src="./assets/images/gallery-architecture.jpg" data-title="Aurelia Glass Facade at Sunset" data-caption="Architecture &middot; Golden hour reflection across commercial facade">
+            <img src="./assets/images/gallery-architecture.jpg" alt="Golden sunlight reflecting on modern glass skyscraper" loading="lazy">
+            <figcaption class="masonry-overlay">
+              <span class="masonry-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+              <span class="masonry-cat">Corporate Architecture</span>
+              <p class="masonry-title">Golden Facade Study</p>
+            </figcaption>
+          </figure>
+
+          <!-- 10 -->
+          <figure class="masonry-item filter-item mb-4" data-category="launches" data-src="./assets/images/biz-retail.jpg" data-title="Kala &amp; Loom Flagship Preview" data-caption="Company Launches &middot; Travertine flagship boutique showcase in New Delhi">
+            <img src="./assets/images/biz-retail.jpg" alt="Luxury travertine retail flagship boutique" loading="lazy">
+            <figcaption class="masonry-overlay">
+              <span class="masonry-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+              <span class="masonry-cat">Company Launches</span>
+              <p class="masonry-title">Flagship Boutique Preview</p>
+            </figcaption>
+          </figure>
+
+          <!-- 11 -->
+          <figure class="masonry-item filter-item mb-4" data-category="events" data-src="./assets/images/gallery-skyline.jpg" data-title="Mumbai Harbour After Dusk" data-caption="Corporate Presence &middot; The financial capital skyline illuminating evening executive gatherings">
+            <img src="./assets/images/gallery-skyline.jpg" alt="Illuminated Mumbai skyline along the coast at night" loading="lazy">
+            <figcaption class="masonry-overlay">
+              <span class="masonry-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+              <span class="masonry-cat">Executive Presence</span>
+              <p class="masonry-title">Mumbai After Dusk</p>
+            </figcaption>
+          </figure>
+
+          <!-- 12 -->
+          <figure class="masonry-item filter-item mb-4" data-category="launches" data-src="./assets/images/gallery-retreat.jpg" data-title="Coastal Private Retreat Dusk Study" data-caption="Hospitality &middot; Stone terrace villa and twilight pool installation">
+            <img src="./assets/images/gallery-retreat.jpg" alt="Stone villa retreat with illuminated pool at twilight" loading="lazy">
+            <figcaption class="masonry-overlay">
+              <span class="masonry-zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+              <span class="masonry-cat">Company Launches</span>
+              <p class="masonry-title">Twilight Coastal Retreat</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRESS & SPEAKING CTA -->
+    <section class="cta-band text-center">
+      <div class="container reveal">
+        <span class="eyebrow eyebrow-center">Press &amp; Speaking</span>
+        <h2 class="display-title text-ivory">Media Features, Keynotes &amp; Event Invitations</h2>
+        <p class="section-lead text-muted-light mx-auto mb-4">For keynote invitations, press kits, or approved editorial photography, reach out to our corporate communications office.</p>
+        <a href="./contact.html?interest=Corporate%20Enquiry" class="btn-gold">Contact Media Desk <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX PREVIEW -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview"><i class="bi bi-x-lg"></i></button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image"><i class="bi bi-chevron-left"></i></button>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image"><i class="bi bi-chevron-right"></i></button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="">
+      <h2 id="lightboxTitle" class="h3 font-display text-ivory mb-1"></h2>
+      <p id="lightboxCaption" class="small text-gold mb-0" style="letter-spacing: 0.08em;"></p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="luxury-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="brand-monogram mb-3" href="./index.html">
+            <span class="monogram-box">DK</span>
+            <span class="brand-text">
+              <span class="brand-name">Devraj Kulkarni</span>
+              <span class="brand-sub">Entrepreneur &middot; Investor &middot; Leader</span>
+            </span>
+          </a>
+          <p class="small mt-3 mb-4" style="max-width: 340px;">Founder &amp; Chairman of Kulkarni Holdings &amp; Ventures — a fictional multi-industry portfolio created for executive website demonstration.</p>
+          <div class="social-links-row">
+            <a href="https://www.linkedin.com/in/parth-patel-6868a6434?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="./contact.html" class="social-icon-btn" aria-label="Executive Email"><i class="bi bi-envelope"></i></a>
+            <a href="./gallery.html" class="social-icon-btn" aria-label="Media Gallery"><i class="bi bi-camera"></i></a>
+            <a href="./businesses.html" class="social-icon-btn" aria-label="Business Portfolio"><i class="bi bi-building"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About Me</a></li>
+            <li><a href="./businesses.html">My Business Empire</a></li>
+            <li><a href="./achievements.html">Achievements</a></li>
+            <li><a href="./projects.html">Projects &amp; Investments</a></li>
+            <li><a href="./gallery.html">Media &amp; Gallery</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <h3 class="footer-heading">Business Categories</h3>
+          <ul class="footer-links">
+            <li><a href="./businesses.html#aurelia">Real Estate &amp; Infrastructure</a></li>
+            <li><a href="./businesses.html#vantagecore">Technology &amp; IT Solutions</a></li>
+            <li><a href="./businesses.html#kalaloom">Retail &amp; Lifestyle</a></li>
+            <li><a href="./businesses.html#sovereign">Hospitality &amp; Luxury</a></li>
+            <li><a href="./businesses.html#meridian">Finance &amp; Consultancy</a></li>
+            <li><a href="./businesses.html#monolith">Digital Marketing &amp; Media</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-3">
+          <h3 class="footer-heading">Executive Office</h3>
+          <ul class="footer-links">
+            <li><i class="bi bi-geo-alt text-gold me-2"></i>Level 42, One Bandra Crest, BKC, Mumbai (Placeholder)</li>
+            <li><i class="bi bi-envelope text-gold me-2"></i><a href="mailto:office@devrajkulkarni-demo.example">office@devrajkulkarni-demo.example</a></li>
+            <li><i class="bi bi-telephone text-gold me-2"></i><a href="tel:+912200000000">+91 22 0000 0000 (Sample)</a></li>
+          </ul>
+          <p class="demo-ribbon-note mb-0">All companies, metrics, and contact details are fictional demonstration content.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <div>&copy; <span id="currentYear">2026</span> Devraj Kulkarni &middot; Kulkarni Holdings &amp; Ventures (Demo Portfolio). All rights reserved.</div>
+        <div>
+          Designed &amp; Developed by
+          <a href="https://www.linkedin.com/in/parth-patel-6868a6434?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="designer-credit-link ms-1">
+            Parth Patel <i class="bi bi-linkedin" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/script.js"></script>
+</body>
+</html>
